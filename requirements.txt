@@ -1,0 +1,10 @@
+opencv-python
+ultralytics
+scikit-learn
+lightgbm
+pandas
+numpy
+matplotlib
+seaborn
+joblib
+python-pptx

@@ -1,0 +1,12 @@
+# Ignore large dataset folders & zip files
+YawDD_Frames/
+*.zip
+*.avi
+*.mp4
+
+# Ignore Python cache & macOS system files
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
